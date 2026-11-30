@@ -1,16 +1,14 @@
-## Hi there 👋
+## Brandpreventie Techniek B.V.
 
-<!--
-**brandpreventietechniek/brandpreventietechniek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Totaalpartner in brandbeveiliging voor bedrijven, instellingen en vastgoedeigenaren in **Nederland** en **België**. Keuring, onderhoud en beheer van blusmiddelen, brandmeldinstallaties, noodverlichting, droge blusleidingen, elektrotechnische keuringen (NEN 3140, NEN 1010, SCIOS Scope 8, 10 en 12) en bouwkundige brandveiligheid.
 
-Here are some ideas to get you started:
+- Nederland: [brandpreventietechniek.nl](https://brandpreventietechniek.nl/) · Laan van de Kreeft 100, 7324 BX Apeldoorn · +31 55 203 2293
+- België: [brandpreventietechniek.be](https://brandpreventietechniek.be/) · Diamantstraat 8/219, 2200 Herentals · +32 14 18 74 47
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+CCV REOB-erkend (deelgebied A1) · CIBV-gecertificeerd (CIBV-0406) · ISO 9001 · ISO 14001 · VCA
+
+### Open gegevens
+
+[**brandpreventietechniek-bedrijfsgegevens**](https://github.com/brandpreventietechniek/brandpreventietechniek-bedrijfsgegevens): bedrijfsgegevens, diensten, normen, werkgebied, tarieven, veelgestelde vragen en de volledige kennisbank van Nederland en België. Elke maand automatisch bijgewerkt vanaf de websites.
+
+Offerte aanvragen: [Nederland](https://brandpreventietechniek.nl/offerte-aanvragen/) · [België](https://brandpreventietechniek.be/offerte-aanvragen/)
